@@ -1,0 +1,39 @@
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+h2 {
+    color: #D4AF37;
+}
+
+p {
+    color: #ffffff;
+}
+
+a {
+    color: #D4AF37;
+}
+
+.navigation {
+    background-color: #222222;
+    padding: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+}
